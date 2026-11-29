@@ -1,23 +1,21 @@
+APClips
 Airliners
-AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
 Chatujme.cz
 Codolio
 Cracked Forum
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-GitHub
 HackerNews
-HackerRank
 Hashnode
-Houzz
 Hubski
 Instapaper
 Linktree
-LiveJournal
 LushStories
 ObservableHQ
 Odysee
@@ -37,16 +35,17 @@ Spotify
 Trakt
 TryHackMe
 Velomania
+Venmo
 Vero
 Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
