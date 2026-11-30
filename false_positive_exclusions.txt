@@ -3,7 +3,6 @@ Airliners
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
 Chatujme.cz
 Codolio
 Cracked Forum
@@ -19,9 +18,7 @@ Linktree
 LushStories
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -32,20 +29,18 @@ Shelf
 SlideShare
 Splice
 Spotify
-Trakt
 TryHackMe
 Velomania
-Venmo
 Vero
 Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
 opennet
 phpRU
 social.tchncs.de
-xHamster
