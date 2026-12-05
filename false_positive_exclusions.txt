@@ -14,14 +14,10 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Linktree
-LushStories
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -30,7 +26,6 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
 Trakt
 TryHackMe
@@ -41,7 +36,6 @@ YandexMusic
 authorSTREAM
 dailykos
 fixya
-hunting
 igromania
 interpals
 mercadolivre
