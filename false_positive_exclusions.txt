@@ -4,7 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
 Championat
 Chatujme.cz
 Codolio
@@ -19,11 +18,9 @@ Instapaper
 Linktree
 LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -32,13 +29,16 @@ RocketTube
 Scribd
 Shelf
 SlideShare
+Snapchat
 Spotify
 Trakt
 TryHackMe
 Velomania
+Venmo
 Vero
 Wikipedia
 YandexMusic
+authorSTREAM
 dailykos
 fixya
 hunting
