@@ -1,19 +1,20 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
+Championat
 Chatujme.cz
-Codecademy
 Codolio
 Cracked Forum
 DMOJ
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-GitHub
 Hashnode
-Houzz
 Hubski
 Instapaper
 Kongregate
@@ -23,8 +24,8 @@ Memrise
 Minecraft
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
+Pornhub
 Rarible
 Realmeye
 Reddit
@@ -43,7 +44,9 @@ authorSTREAM
 dailykos
 fixya
 hunting
+igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
